@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #1a1a2e, #16213e);
+    color: #eee;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    transition: 0.2s;
+}
+
+header nav a:hover {
+    color: #00c6ff;
+}
+
+/* Home Section */
+#home {
+    text-align: center;
+    padding: 50px 25px;
+}
+
+#home button {
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+/* Gaya Umum Setiap Section */
+section {
+    max-width: 900px;
+    margin: 30px auto;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.3);
+}
+
+section h2 {
+    margin-bottom: 15px;
+    border-bottom: 2px solid #8a2be2;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+/* Bagian Profil */
+.profil-container {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.foto img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #8a2be2;
+    box-shadow: 0 0 15px #8a2be2;
+    object-fit: cover;
+}
+
+.data p {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+/* SKILL FANTASY 🔥 */
+.skill-box {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.skill-item {
+    margin-bottom: 15px;
+}
+
+.skill-item p {
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.bar {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    overflow: hidden;
+    width: 100%;
+    height: 25px;
+}
+
+.nilai {
+    height: 100%;
+    line-height: 25px;
+    padding-right: 15px;
+    text-align: right;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    box-shadow: 0 0 10px #00c6ff;
+    transition: 0.5s;
+}
+
+.nilai:hover {
+    box-shadow: 0 0 20px #00c6ff;
+}
+
+/* Galeri */
+.galeri-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.box {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.box img:hover {
+    transform: scale(1.1);
+}
+
+/* Kontak (Form) */
+#kontak form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+    margin-top: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 14px;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+button {
+    background: #8a2be2;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #6a1bb9;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+    font-size: 14px;
+}
